@@ -1,0 +1,20 @@
+# Zephyr build
+build/
+out/
+
+# Zephyr workspace
+zephyr/
+modules/
+.bootloader/
+.west/
+
+# Python
+.venv/
+__pycache__/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
